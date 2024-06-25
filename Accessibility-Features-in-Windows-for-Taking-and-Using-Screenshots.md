@@ -6,7 +6,7 @@ An all-in-one suite of accessibility tools is available on Windows 10 and Window
 
 ## **How do I take a screenshot on my computer?**
 
-For many users, [[how do I get a screenshot on my PC](https://screenpixel.org/how-to-take-a-screenshot-on-windows-pc-make-and-save-snapshots-easily/)](https://screenpixel.org/how-to-take-a-screenshot-on-windows-pc-make-and-save-snapshots-easily/) could be the most frequently asked question. Windows has built in a few easy ways to do it:
+For many users, [how do I get a screenshot on my PC](https://screenpixel.org/how-to-take-a-screenshot-on-windows-pc-make-and-save-snapshots-easily/) could be the most frequently asked question. Windows has built in a few easy ways to do it:
 
 - **PrtScn:** This is the Print Screen key. Pressing it captures the entire screen and copies it into Clipboard, allowing you to paste it into an image editor or document.
 - **Snipping Tool:** This is a built-in tool that offers different modes of snipping for capturing a specific part of the screen. Then, you can annotate and save your screenshot after capturing it.
