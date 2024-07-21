@@ -13,6 +13,7 @@ Over time, however, dust, dirt, and other allergens collect in the ducts and ven
 When not properly cared for, air ducts and vents become places where different contaminants may take hold and grow. These include dust mites, pet dander, mold spores, pollen, and even bacteria.
 
 These now can be circulated throughout the living space, increasing allergies, asthma, and other respiratory conditions with each on cycle of the HVAC system. Additionally, this dust/debris buildup acts to restrict airflow, which will make the system work harder and use more energy, resulting in higher utility bills and added wear on the system.
+![HVACNY](https://github.com/user-attachments/assets/24429657-e253-4243-a80b-41a061cbe0a0)
 
 ## **Advantages of HVAC Cleaning**
 
