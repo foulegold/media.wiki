@@ -3,6 +3,7 @@ Smontovat nově koupený nábytek vyžaduje určitou zručnost nebo alespoň mí
 ## Co určuje náročnost montáže nábytku?
 
 Montáž některých zařízení může být velmi jednoduchá: vybalení balíku často zabere více času než montáž nábytku. Ne všechna zařízení je však stejně snadné sestavit sami. Předpokládá se, že čím složitější je interiér (např. skříně: nákladní zásuvky, koše, police na ledvinky), tím obtížnější je sestavit je sami. Zásuvky se také obtížně instalují: vodítka musí být zašroubována dokonale rovně, aby se konstrukce hladce vysouvala. Šikovný [montér nábytku](https://mistrhouse.cz/cz/sborka-mebeli/) si poradí s každým problémem.
+![monter nabytku](https://github.com/user-attachments/assets/21a7a34c-6208-4a3e-b454-724c99426658)
 
 Mezi produkty, které většinou nejsou určeny pro svépomocnou montáž, patří kuchyňský nábytek na míru a různé typy skříní, polic a jiných vestavných konstrukcí. V jejich případě je většinou nutné nábytek připevnit ke stěně: docílíme tak bezpečnosti celé konstrukce a stability. Nehrozí tak náhlé spadnutí jednotlivých skříněk. Vývoj kuchyně a montáž dalšího nábytku na míru vyžaduje také přesnost pro dosažení dokonalého efektu bez mezer a mezer. Jednotlivé stavební prvky je nutné průběžně řezat a přesně definovaným způsobem spojovat. Pro laika bude těžké dosáhnout krásného výsledku. Mnoho zákazníků si objednává také [montáž nábytku ikea](https://mistrhouse.cz/cz/sborka-mebeli/montazh-mebeli-ikea)**.**
 
