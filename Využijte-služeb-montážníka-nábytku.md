@@ -1,0 +1,11 @@
+Smontovat nově koupený nábytek vyžaduje určitou zručnost nebo alespoň mít k tomu patřičné nářadí. Pro někoho je to velmi složité, proto existuje služba montáž nábytku.
+
+## Co určuje náročnost montáže nábytku?
+
+Montáž některých zařízení může být velmi jednoduchá: vybalení balíku často zabere více času než montáž nábytku. Ne všechna zařízení je však stejně snadné sestavit sami. Předpokládá se, že čím složitější je interiér (např. skříně: nákladní zásuvky, koše, police na ledvinky), tím obtížnější je sestavit je sami. Zásuvky se také obtížně instalují: vodítka musí být zašroubována dokonale rovně, aby se konstrukce hladce vysouvala. Šikovný [[montér nábytku](https://mistrhouse.cz/cz/sborka-mebeli/)](https://mistrhouse.cz/cz/sborka-mebeli/) si poradí s každým problémem.
+
+Mezi produkty, které většinou nejsou určeny pro svépomocnou montáž, patří kuchyňský nábytek na míru a různé typy skříní, polic a jiných vestavných konstrukcí. V jejich případě je většinou nutné nábytek připevnit ke stěně: docílíme tak bezpečnosti celé konstrukce a stability. Nehrozí tak náhlé spadnutí jednotlivých skříněk. Vývoj kuchyně a montáž dalšího nábytku na míru vyžaduje také přesnost pro dosažení dokonalého efektu bez mezer a mezer. Jednotlivé stavební prvky je nutné průběžně řezat a přesně definovaným způsobem spojovat. Pro laika bude těžké dosáhnout krásného výsledku. Mnoho zákazníků si objednává také [[montáž nábytku ikea](https://mistrhouse.cz/cz/sborka-mebeli/montazh-mebeli-ikea)](https://mistrhouse.cz/cz/sborka-mebeli/montazh-mebeli-ikea)**.**
+
+## Kdy se vyplatí využít služeb profesionálů na montáž nábytku?
+
+[[Montáž nábytku práce](https://mistrhouse.cz/cz/sborka-mebeli/)](https://mistrhouse.cz/cz/sborka-mebeli/) je vhodné zvážit v mnoha situacích. V první řadě, pokud objednáváte velký nábytek do kuchyně nebo šatní skříně, musíte počítat s tím, že montáž svépomocí bude velmi zdlouhavá. Sestavení celé kuchyně svépomocí málokdy zabere pár hodin. V takovém případě je rozhodně lepší svěřit tento úkol profesionálům, kteří pracují efektivně. Obvykle v jedné místnosti pracuje více lidí současně, což výrazně urychluje instalaci. Za připomenutí také stojí, že profesionální montážní firmy disponují veškerým potřebným příslušenstvím pro montáž nábytku a rozsáhlými znalostmi montáže na různé povrchy.
