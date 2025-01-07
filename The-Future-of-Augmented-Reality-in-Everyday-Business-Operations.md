@@ -3,7 +3,7 @@ Augmented Reality, or AR for short, is no longer something that will happen in t
 ## **Augmented Reality: The Spark Needed for Business Operations to Change**
 
 AR integrates digital elements into the real world, enabling businesses to connect the gap between physical and digital experiences. It has revolutionized traditional industries like retail, healthcare, and logistics, and its influence is only expected to grow.
-
+![a4037cac-d5f7-4e25-8e89-0d46949d50bb](https://github.com/user-attachments/assets/f3e8aeae-4d9e-4ab5-b3b6-ea2dcae656be)
 ### **Improved Customer Engagement**
 
 AR reimagines the way businesses talk about their business with customers by creating immersive, personalized experiences. Here's how:
