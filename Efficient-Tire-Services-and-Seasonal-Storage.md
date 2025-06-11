@@ -1,6 +1,6 @@
 # **Efektivní servis pneumatik a sezónní uskladnění pneumatik**
 
-V dnešní době automobilové údržby je důležité [podívejte se](https://www.drivelab.cz/) na všechny aspekty péče o pneumatiky — od montáže, vyvažování, sezónního uskladnění až po likvidaci. Tato služba zajišťuje bezpečnost, výkonnost i dlouhověkost pneumatik různých typů: standardní, SUV i run‑flat. následující text objasní klíčové kroky, výhody a procesy související s péčí o pneumatiky.
+V dnešní době automobilové údržby je důležité [podívejte se](https://www.drivelab.cz/sluzby/vymena-oleje) na všechny aspekty péče o pneumatiky — od montáže, vyvažování, sezónního uskladnění až po likvidaci. Tato služba zajišťuje bezpečnost, výkonnost i dlouhověkost pneumatik různých typů: standardní, SUV i run‑flat. následující text objasní klíčové kroky, výhody a procesy související s péčí o pneumatiky.
 
 ## **Montáž pneumatik**
 
