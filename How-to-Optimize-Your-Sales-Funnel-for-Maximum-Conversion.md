@@ -26,6 +26,8 @@ An inefficient funnel is like a leak that is dripping money. Excessive bounce ra
 
 Put another way, optimization is what lies between potential and profit.
 
+<img width="1536" height="1024" alt="sales2" src="https://github.com/user-attachments/assets/bcbc701a-489a-4a57-972a-3c1532968007" />
+
 ### **Emotional Hooks: Capturing Attention Early**
 
 And even with all the advancements in analytics and automation, conversion all starts with human psychology. Emotional hooks instantly connect with prospects. These hooks include:
