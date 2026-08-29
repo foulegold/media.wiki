@@ -10,6 +10,8 @@ Seit dem 1. Dezember 2021 gelten für Verbraucherverträge über Telekommunikati
 
 Daraus folgt ein oft übersehener Punkt: Ein alter Vertrag, der längst über die Erstlaufzeit hinaus läuft, ist heute monatlich kündbar. Wer seit Jahren dieselbe Grundgebühr zahlt, weil er einen Verlängerungszwang vermutet, zahlt ohne Not.
 
+<img width="2720" height="1660" alt="vertragslaufzeit_vs_monatlich_kuendbar" src="https://github.com/user-attachments/assets/d99bcd15-19b9-48b1-a70a-8d9ef0fc35ea" />
+
 ### Kündigung und Textform
 
 Die Kündigung bedarf der Textform. Eine E-Mail genügt, ein Fax ebenfalls, die Unterschrift ist nicht erforderlich. Anbieter mit Online-Vertragsschluss müssen zudem eine Kündigungsschaltfläche bereitstellen, die ohne Anmeldung erreichbar ist und den Vorgang bestätigt. Die Bestätigung ist der Nachweis, den Sie im Streitfall brauchen.
